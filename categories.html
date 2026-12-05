@@ -188,13 +188,13 @@
 						<div class="product-item">
 							<div class="product product_filter">
 								<div class="product_image">
-									<a href="images/trap-combined-3-in-1.jpg" target="_blank" rel="noopener"><img src="images/trap-combined-3-in-1.jpg" alt="ফ্রুট ফ্লাই ট্র্যাপ"></a>
+									<a href="#" class="la_zoom" data-full="images/trap-combined-3-in-1.jpg"><img src="images/trap-combined-3-in-1.jpg" alt="ফ্রুট ফ্লাই ট্র্যাপ"></a>
 								</div>
 								<div class="product_info">
 									<h6 class="product_name"><a href="categories.html">ফ্রুট ফ্লাই ট্র্যাপ</a></h6>
 									<p class="la_category_desc">Fruit Fly Trap — ফল বাগানের মাছি দমনে</p>
 									<div class="product_price">দাম জানতে কল করুন</div>
-									<div class="la_proof"><img src="images/193488861_10219790375695650_3502202468485438658_n.jpg" alt="ট্র্যাপে ধরা মাছি পোকা"><span>ট্র্যাপে ধরা মাছি — কার্যকারিতার প্রমাণ</span></div>
+									<div class="la_proof"><a href="#" class="la_zoom" data-full="images/193488861_10219790375695650_3502202468485438658_n.jpg"><img src="images/193488861_10219790375695650_3502202468485438658_n.jpg" alt="ট্র্যাপে ধরা মাছি পোকা"></a><span>ট্র্যাপে ধরা মাছি — কার্যকারিতার প্রমাণ</span></div>
 								</div>
 							</div>
 							<div class="red_button add_to_cart_button"><a href="tel:+8801712079793">অর্ডার করতে কল করুন</a></div>
@@ -237,6 +237,7 @@
 					<div class="section_title">
 						<h2><b>ফ্রুট ফ্লাই লিউর</b></h2>
 						<p class="la_section_sub">চারটি আলাদা লিউর — ফলের জন্য দুটি, সবজির জন্য দুটি। প্রতিটির দাম আলাদা, জানতে কল করুন</p>
+				<div class="la_size_note"><a href="#" class="la_zoom" data-full="images/lure-combined-2-in-1.jpg"><img src="images/lure-combined-2-in-1.jpg" alt="লিউরের মাপ"></a><span>লিউরের মাপ &mdash; ১.০ সেমি &times; ৪.০ সেমি</span></div>
 					</div>
 				</div>
 			</div>
@@ -245,7 +246,7 @@
 <div class="product-item">
 							<div class="product product_filter">
 								<div class="product_image">
-									<a href="images/lure-easy.webp" target="_blank" rel="noopener"><img src="images/lure-easy.webp" alt="ইজি ফ্রুট লিউর"></a>
+									<a href="#" class="la_zoom" data-full="images/lure-easy.webp"><img src="images/lure-easy.webp" alt="ইজি ফ্রুট লিউর"></a>
 								</div>
 								<div class="product_info">
 									<h6 class="product_name"><a href="categories.html">ইজি ফ্রুট লিউর</a></h6>
@@ -258,7 +259,7 @@
 <div class="product-item">
 							<div class="product product_filter">
 								<div class="product_image">
-									<a href="images/lure-future.webp" target="_blank" rel="noopener"><img src="images/lure-future.webp" alt="ফিউচার ফ্রুট লিউর"></a>
+									<a href="#" class="la_zoom" data-full="images/lure-future.webp"><img src="images/lure-future.webp" alt="ফিউচার ফ্রুট লিউর"></a>
 								</div>
 								<div class="product_info">
 									<h6 class="product_name"><a href="categories.html">ফিউচার ফ্রুট লিউর</a></h6>
@@ -274,7 +275,7 @@
 <div class="product-item">
 							<div class="product product_filter">
 								<div class="product_image">
-									<a href="images/lure-agent.webp" target="_blank" rel="noopener"><img src="images/lure-agent.webp" alt="এজেন্ট ফ্রুট লিউর"></a>
+									<a href="#" class="la_zoom" data-full="images/lure-agent.webp"><img src="images/lure-agent.webp" alt="এজেন্ট ফ্রুট লিউর"></a>
 								</div>
 								<div class="product_info">
 									<h6 class="product_name"><a href="categories.html">এজেন্ট</a></h6>
@@ -287,7 +288,7 @@
 <div class="product-item">
 							<div class="product product_filter">
 								<div class="product_image">
-									<a href="images/lure-arrest.webp" target="_blank" rel="noopener"><img src="images/lure-arrest.webp" alt="এরেস্ট ফ্রুট লিউর"></a>
+									<a href="#" class="la_zoom" data-full="images/lure-arrest.webp"><img src="images/lure-arrest.webp" alt="এরেস্ট ফ্রুট লিউর"></a>
 								</div>
 								<div class="product_info">
 									<h6 class="product_name"><a href="categories.html">এরেস্ট</a></h6>
@@ -410,6 +411,30 @@
 <script src="plugins/easing/easing.js"></script>
 <script src="plugins/jquery-ui-1.12.1.custom/jquery-ui.js"></script>
 <script src="js/categories_custom.js"></script>
+
+<!-- Full-photo view with a back button -->
+<div class="la_lightbox" id="laLightbox" style="display:none">
+	<div class="la_lightbox_inner">
+		<img id="laLightboxImg" src="" alt="পণ্যের ছবি">
+		<br>
+		<button class="la_lightbox_back" id="laLightboxBack" type="button">&larr; ফিরে যান</button>
+		<button class="la_lightbox_close" id="laLightboxClose" type="button" aria-label="বন্ধ করুন">&#10005;</button>
+	</div>
+</div>
+<script>
+(function(){
+	var box=document.getElementById('laLightbox'), img=document.getElementById('laLightboxImg');
+	function closeBox(){ box.style.display='none'; document.body.style.overflow=''; }
+	var links=document.querySelectorAll('.la_zoom');
+	for(var i=0;i<links.length;i++){
+		links[i].addEventListener('click', function(e){ e.preventDefault(); img.src=this.getAttribute('data-full'); box.style.display='flex'; document.body.style.overflow='hidden'; });
+	}
+	document.getElementById('laLightboxBack').addEventListener('click', closeBox);
+	document.getElementById('laLightboxClose').addEventListener('click', closeBox);
+	box.addEventListener('click', function(e){ if(e.target===box) closeBox(); });
+	document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeBox(); });
+})();
+</script>
 </body>
 
 </html>

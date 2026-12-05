@@ -230,3 +230,14 @@
 .la_proof { margin-top: 10px; }
 .la_proof img { width: 100%; height: 110px; object-fit: cover; border-radius: 6px; display: block; }
 .la_proof span { display: block; font-size: 13px; color: #555; margin-top: 4px; }
+
+/* Full-photo lightbox with a back button */
+.la_lightbox { position: fixed; inset: 0; z-index: 9999; background: rgba(0,0,0,.85); align-items: center; justify-content: center; padding: 20px; }
+.la_lightbox_inner { position: relative; max-width: 900px; width: 100%; text-align: center; }
+.la_lightbox_inner img { max-width: 100%; max-height: 78vh; border-radius: 8px; }
+.la_lightbox_back { display: inline-block; margin-top: 14px; background: var(--la-orange); color: #fff; border: 0; padding: 10px 22px; font-size: 16px; border-radius: 30px; cursor: pointer; }
+.la_lightbox_close { position: absolute; top: -14px; right: -6px; width: 38px; height: 38px; border-radius: 50%; border: 0; background: #fff; color: #222; font-size: 18px; cursor: pointer; }
+/* Lure size (measurement) photo under the lure heading */
+.la_size_note { text-align: center; margin: 6px auto 18px; max-width: 640px; }
+.la_size_note img { width: 100%; border-radius: 8px; }
+.la_size_note span { display: block; font-size: 14px; color: #555; margin-top: 6px; }
