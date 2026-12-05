@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" role="img" aria-label="Leading Agro">
+  <title>Leading Agro</title>
+  <circle cx="180" cy="100" r="97" fill="#F58220"/>
+  <!-- single medium green leaf above the D of Leading -->
+  <path d="M166 24 C184 30 191 48 178 59 C165 53 159 38 166 24 Z" fill="#2E9E4F"/>
+  <path d="M168 58 C172 48 176 40 182 34" fill="none" stroke="#1E7A34" stroke-width="2" stroke-linecap="round"/>
+  <!-- Leading; the i renders with a white dot above it on the orange -->
+  <text x="180" y="108" text-anchor="middle" font-family="Poppins, Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF">Leading</text>
+  <!-- Agro, centred below Leading at half the size, with a gap -->
+  <text x="180" y="152" text-anchor="middle" font-family="Poppins, Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="3" fill="#FFFFFF">Agro</text>
+</svg>

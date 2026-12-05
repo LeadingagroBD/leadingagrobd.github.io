@@ -1,0 +1,227 @@
+/* Leading Agro — brand polish (orange + green), loaded after the template styles.
+   Business name is always just "Leading Agro". */
+
+:root {
+  --la-orange: #F58220;
+  --la-orange-dark: #D96C0A;
+  --la-orange-soft: #FFF3E0;
+  --la-green: #2E7D32;
+  --la-green-dark: #1E3A24;
+  --la-green-soft: #E8F5E9;
+  --la-ink: #1E1E27;
+  --la-grey: #5F6368;
+}
+
+/* Header logo: the orange Leading Agro mark */
+.brand-logo-dark,
+.logo_container img {
+  height: 64px !important;
+  width: auto !important;
+}
+.logo_container {
+  display: flex;
+  align-items: center;
+  height: 100px;
+}
+
+/* Top bar: deep green instead of near-black */
+.top_nav { background: var(--la-green-dark); }
+.top_nav_left { color: #FFD9B0; }
+.currency, .account { background: var(--la-green-dark); }
+
+/* Navigation */
+.navbar_menu li a:hover { color: var(--la-orange-dark); }
+.navbar_menu li a { font-size: 14px; }
+.checkout a { background: var(--la-orange-soft); }
+.checkout a:hover { color: var(--la-orange-dark); }
+
+/* Hero: readable text over the video */
+.main_slider_content {
+  background: rgba(20, 40, 22, 0.55);
+  padding: 32px 36px;
+  border-radius: 18px;
+  max-width: 640px;
+}
+.main_slider_content h5 { color: #FFD9B0; letter-spacing: 4px; }
+.main_slider_content h1 { font-size: 44px; line-height: 1.25; }
+
+/* Buttons: orange instead of template red */
+.red_button,
+.newsletter_submit_btn {
+  background: var(--la-orange) !important;
+  border-radius: 999px !important;
+}
+.red_button:hover,
+.newsletter_submit_btn:hover {
+  background: var(--la-orange-dark) !important;
+}
+.red_button a { color: #fff; }
+
+/* Section titles: orange underline accent */
+.section_title h2::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 4px;
+  background: var(--la-orange);
+  margin: 12px auto 0;
+  border-radius: 2px;
+}
+.la_section_sub {
+  color: var(--la-grey);
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+/* Product cards: soft, rounded, modern */
+.product {
+  border: 1px solid #EEEEEE;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+.product:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+.product_image img { border-radius: 16px 16px 0 0; }
+.product_name a { color: var(--la-ink); font-size: 17px; }
+.product_name a:hover { color: var(--la-orange-dark); }
+.la_category_desc {
+  color: var(--la-grey);
+  font-size: 14px;
+  margin: 4px 0 8px;
+}
+.product_price {
+  color: var(--la-green) !important;
+  font-weight: 600;
+  font-size: 15px !important;
+}
+/* Icon tiles for product lines with no photo in the repo */
+.la_icon_tile {
+  height: 235px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--la-orange-soft), var(--la-green-soft));
+}
+.la_icon_tile a { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; }
+.la_icon_tile i { font-size: 76px; color: var(--la-orange); }
+.la_icon_tile_green i { color: var(--la-green); }
+
+/* Benefit strip */
+.benefit { background: var(--la-orange-soft); }
+.benefit_icon i { color: var(--la-orange); }
+.benefit_content h6 { color: var(--la-ink); }
+
+/* Contact banner / newsletter band */
+.newsletter { background: var(--la-green-dark); }
+.newsletter_text h4, .newsletter_text p { color: #fff; }
+
+/* Footer */
+.footer { background: var(--la-green-dark); }
+.footer_nav li a, .footer .cr, .footer .cr a { color: #B9C4BB; }
+.footer_nav li a:hover, .footer .cr a:hover { color: #FFD9B0; }
+
+/* Sidebar help card (categories page) */
+.la_help_card {
+  background: var(--la-orange-soft);
+  border-radius: 12px;
+  padding: 18px;
+}
+.la_help_card p { color: var(--la-ink); font-size: 14px; }
+.la_help_card a { color: var(--la-orange-dark); }
+
+/* ---- Round 2 polish: rhythm, alignment, real actions only ---- */
+
+/* Consistent section rhythm */
+.new_arrivals, .best_sellers, .benefit { padding: 56px 0; }
+.new_arrivals { padding-top: 64px; }
+.section_title h2 { font-size: 32px; letter-spacing: .2px; }
+
+/* Header: active page + a real call button instead of dead icons */
+.navbar_menu li a { padding-bottom: 4px; border-bottom: 2px solid transparent; }
+.navbar_menu li.active a { color: var(--la-orange-dark); border-bottom-color: var(--la-orange); }
+.la_call a {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--la-orange); color: #fff !important;
+  padding: 10px 18px; border-radius: 999px; font-weight: 700; font-size: 14px;
+  white-space: nowrap;
+}
+.la_call a:hover { background: var(--la-orange-dark); color: #fff !important; }
+.navbar_user { display: flex; align-items: center; }
+
+/* Hero: video fills the frame, text stays readable */
+.main_slider { position: relative; overflow: hidden; min-height: 520px; }
+.bg_video { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; }
+.main_slider_content h1 { font-weight: 700; }
+.shop_now_button a { font-size: 15px; }
+
+/* Product cards: aligned images, roomy info, clear call action */
+.product_image { height: 235px; overflow: hidden; background: var(--la-orange-soft); }
+.product_image img { width: 100%; height: 235px; object-fit: cover; display: block; }
+.product_info { padding: 18px 18px 20px; text-align: center; }
+.product_name { margin-bottom: 2px; }
+.add_to_cart_button { margin-top: 0; }
+.add_to_cart_button a { font-size: 14px; font-weight: 700; }
+
+/* Why Leading Agro strip (replaces the duplicated best-sellers slider) */
+.la_why { background: var(--la-green-dark); padding: 56px 0; }
+.la_why h2 { color: #fff; text-align: center; font-size: 30px; margin-bottom: 8px; }
+.la_why .la_section_sub { color: #B9C4BB; text-align: center; margin-bottom: 32px; }
+.la_why_grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.la_why_card { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14); border-radius: 16px; padding: 28px 24px; text-align: center; }
+.la_why_card i { font-size: 40px; color: #FFD9B0; }
+.la_why_card h3 { color: #fff; font-size: 19px; margin: 14px 0 8px; }
+.la_why_card p { color: #D7DEDA; font-size: 15px; line-height: 1.6; margin: 0; }
+
+/* Benefit strip spacing */
+.benefit_row { padding: 8px 0; }
+.benefit_item { gap: 14px; }
+
+/* Categories page */
+.product_section_container { padding-top: 32px; }
+.sidebar_title h5 { color: var(--la-ink); }
+.sidebar_categories li a:hover { color: var(--la-orange-dark); }
+.la_result_count { color: var(--la-grey); font-size: 15px; padding: 8px 0 20px; }
+.la_result_count b { color: var(--la-ink); }
+
+/* Contact page */
+.contact_contents h1, .get_in_touch_contents h1 { font-size: 30px; color: var(--la-ink); }
+.form_input, .input_message { border-radius: 10px !important; }
+.form_input:focus, .input_message:focus { border-color: var(--la-orange) !important; outline: none; box-shadow: 0 0 0 3px rgba(245,130,32,.18); }
+
+/* Footer breathing room */
+.footer { padding-top: 40px; }
+.footer .cr { line-height: 1.8; }
+
+/* Mobile */
+@media (max-width: 992px) {
+  .la_why_grid { grid-template-columns: 1fr; }
+  .la_call a { padding: 8px 14px; font-size: 13px; }
+}
+@media (max-width: 768px) {
+  .brand-logo-dark, .logo_container img { height: 52px !important; }
+  .logo_container { height: 80px; }
+  .main_slider_content { padding: 20px; margin: 0 12px; }
+  .main_slider_content h1 { font-size: 26px !important; line-height: 1.35; }
+  .main_slider_content h5 { font-size: 13px; }
+  .top_nav .text-right { display: none; }
+  .new_arrivals, .best_sellers, .benefit, .la_why { padding: 40px 0; }
+  .section_title h2, .la_why h2 { font-size: 25px; }
+  .main_slider { min-height: 440px; }
+  .product_image, .product_image img, .la_icon_tile { height: 200px; }
+}
+
+/* Fruit fly lures: two groups, four separate products */
+.la_lure_section { padding: 56px 0 64px; background: #FFFDF8; }
+.la_group_title { font-size: 22px; color: var(--la-ink); margin: 28px 0 18px; }
+.la_group_title i { color: var(--la-orange); margin-right: 8px; }
+.la_group_title .fa-leaf { color: var(--la-green); }
+.la_lure_grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+.la_lure_grid .product-item { width: 100% !important; float: none !important; }
+@media (max-width: 768px) {
+  .la_lure_grid { grid-template-columns: 1fr; }
+  .la_lure_section { padding: 40px 0; }
+}
