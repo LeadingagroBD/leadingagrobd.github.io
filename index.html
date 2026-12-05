@@ -177,13 +177,12 @@
 						<div class="product-item">
 							<div class="product product_filter">
 								<div class="product_image">
-									<a href="#" class="la_zoom" data-full="images/trap-combined-3-in-1.jpg"><img src="images/trap-combined-3-in-1.jpg" alt="ফ্রুট ফ্লাই ট্র্যাপ"></a>
+									<a href="#" class="la_zoom" data-gallery="trap"><img src="images/trap-hanging.jpg" alt="ফ্রুট ফ্লাই ট্র্যাপ"></a><span class="la_gallery_badge">৫টি ছবি</span>
 								</div>
 								<div class="product_info">
 									<h6 class="product_name"><a href="categories.html">ফ্রুট ফ্লাই ট্র্যাপ</a></h6>
 									<p class="la_category_desc">Fruit Fly Trap — ফল বাগানের মাছি দমনে</p>
 									<div class="product_price">দাম জানতে কল করুন</div>
-									<div class="la_proof"><a href="#" class="la_zoom" data-full="images/193488861_10219790375695650_3502202468485438658_n.jpg"><img src="images/193488861_10219790375695650_3502202468485438658_n.jpg" alt="ট্র্যাপে ধরা মাছি পোকা"></a><span>ট্র্যাপে ধরা মাছি — কার্যকারিতার প্রমাণ</span></div>
 								</div>
 							</div>
 							<div class="red_button add_to_cart_button"><a href="tel:+8801712079793">অর্ডার করতে কল করুন</a></div>
@@ -222,7 +221,6 @@
 					<div class="section_title">
 						<h2><b>ফ্রুট ফ্লাই লিউর</b></h2>
 						<p class="la_section_sub">চারটি আলাদা লিউর — ফলের জন্য দুটি, সবজির জন্য দুটি। প্রতিটির দাম আলাদা, জানতে কল করুন</p>
-				<div class="la_size_note"><a href="#" class="la_zoom" data-full="images/lure-combined-2-in-1.jpg"><img src="images/lure-combined-2-in-1.jpg" alt="লিউরের মাপ"></a><span>লিউরের মাপ &mdash; ১.০ সেমি &times; ৪.০ সেমি</span></div>
 					</div>
 				</div>
 			</div>
@@ -436,6 +434,12 @@
 <div class="la_lightbox" id="laLightbox" style="display:none">
 	<div class="la_lightbox_inner">
 		<img id="laLightboxImg" src="" alt="পণ্যের ছবি">
+		<div class="la_lightbox_caption" id="laLightboxCaption"></div>
+		<div class="la_lightbox_nav" id="laLightboxNav">
+			<button class="la_lightbox_arrow" id="laLightboxPrev" type="button" aria-label="আগের ছবি">&lsaquo;</button>
+			<span class="la_lightbox_count" id="laLightboxCount"></span>
+			<button class="la_lightbox_arrow" id="laLightboxNext" type="button" aria-label="পরের ছবি">&rsaquo;</button>
+		</div>
 		<br>
 		<button class="la_lightbox_back" id="laLightboxBack" type="button">&larr; ফিরে যান</button>
 		<button class="la_lightbox_close" id="laLightboxClose" type="button" aria-label="বন্ধ করুন">&#10005;</button>
@@ -443,16 +447,46 @@
 </div>
 <script>
 (function(){
-	var box=document.getElementById('laLightbox'), img=document.getElementById('laLightboxImg');
+	var galleries={
+		trap:[
+			{src:'images/trap-hanging.jpg', cap:'ফ্রুট ফ্লাই ট্র্যাপ — ঝুলানো অবস্থা'},
+			{src:'images/trap-open.jpg', cap:'ট্র্যাপ খোলা — ভেতরের লিউর হোল্ডার'},
+			{src:'images/trap-parts.jpg', cap:'ট্র্যাপের সব পার্টস'},
+			{src:'images/lure-size.jpg', cap:'লিউরের মাপ — ১.০ সেমি × ৪.০ সেমি'},
+			{src:'images/193488861_10219790375695650_3502202468485438658_n.jpg', cap:'ট্র্যাপে ধরা মাছি — কার্যকারিতার প্রমাণ'}
+		]
+	};
+	var box=document.getElementById('laLightbox'), img=document.getElementById('laLightboxImg'),
+		cap=document.getElementById('laLightboxCaption'), count=document.getElementById('laLightboxCount'),
+		nav=document.getElementById('laLightboxNav'), cur=[], idx=0;
+	function show(i){
+		idx=(i+cur.length)%cur.length;
+		img.src=cur[idx].src; cap.textContent=cur[idx].cap||'';
+		count.textContent=(idx+1)+' / '+cur.length;
+		nav.style.display=cur.length>1?'block':'none';
+	}
+	function openBox(items,start){ cur=items; box.style.display='flex'; document.body.style.overflow='hidden'; show(start||0); }
 	function closeBox(){ box.style.display='none'; document.body.style.overflow=''; }
 	var links=document.querySelectorAll('.la_zoom');
 	for(var i=0;i<links.length;i++){
-		links[i].addEventListener('click', function(e){ e.preventDefault(); img.src=this.getAttribute('data-full'); box.style.display='flex'; document.body.style.overflow='hidden'; });
+		links[i].addEventListener('click', function(e){
+			e.preventDefault();
+			var g=this.getAttribute('data-gallery');
+			if(g && galleries[g]){ openBox(galleries[g],0); }
+			else{ var im=this.querySelector('img'); openBox([{src:this.getAttribute('data-full'), cap:im?im.getAttribute('alt'):''}],0); }
+		});
 	}
+	document.getElementById('laLightboxPrev').addEventListener('click', function(){ show(idx-1); });
+	document.getElementById('laLightboxNext').addEventListener('click', function(){ show(idx+1); });
 	document.getElementById('laLightboxBack').addEventListener('click', closeBox);
 	document.getElementById('laLightboxClose').addEventListener('click', closeBox);
 	box.addEventListener('click', function(e){ if(e.target===box) closeBox(); });
-	document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeBox(); });
+	document.addEventListener('keydown', function(e){
+		if(box.style.display==='none') return;
+		if(e.key==='Escape') closeBox();
+		if(e.key==='ArrowLeft') show(idx-1);
+		if(e.key==='ArrowRight') show(idx+1);
+	});
 })();
 </script>
 </body>

@@ -241,3 +241,11 @@
 .la_size_note { text-align: center; margin: 6px auto 18px; max-width: 640px; }
 .la_size_note img { width: 100%; border-radius: 8px; }
 .la_size_note span { display: block; font-size: 14px; color: #555; margin-top: 6px; }
+
+/* Trap gallery: badge on the cover, caption and arrows in the lightbox */
+.la_gallery_badge { position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,.65); color: #fff; font-size: 13px; padding: 4px 10px; border-radius: 20px; }
+.product_image { position: relative; }
+.la_lightbox_caption { color: #fff; font-size: 15px; margin-top: 10px; }
+.la_lightbox_nav { margin-top: 8px; }
+.la_lightbox_arrow { background: rgba(255,255,255,.2); color: #fff; border: 0; width: 38px; height: 38px; border-radius: 50%; font-size: 24px; line-height: 1; cursor: pointer; }
+.la_lightbox_count { color: #fff; font-size: 14px; margin: 0 12px; }
