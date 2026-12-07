@@ -432,90 +432,83 @@ html { scrollbar-color: var(--la-brand) var(--la-brand-soft); }
   .la_call a { width: 44px; height: 44px; padding: 0; gap: 0; }
 }
 
-/* Round 5 — Featured showcase (replaces the hero slider + duplicate trap banner).
-   One integrated section: trap hero, four lure cards, company band.
-   Full WHITE background; brand green #2e8a1a only for accents, buttons, hovers. */
+/* Round 6 — Hero slider restored (2026-12-07) with even image panels.
+   Featured Product auto-slider, plain full WHITE background (no video).
+   See the image-panel fix note on .la_hero_image below. */
 .main_slider { background: #fff !important; height: auto !important; min-height: 0 !important; margin-top: 150px; }
 .main_slider::after { content: none !important; display: none !important; }
 .bg_video { display: none !important; }
 .main_slider_content { background: transparent; color: var(--la-ink); padding: 0; max-width: none; }
-.la_showcase { background: #fff; padding: 56px 0 40px; }
-
-/* --- Hero: trap --- */
-.la_showcase_hero { display: grid; grid-template-columns: 1.02fr 1fr; gap: 56px; align-items: center; padding: 8px 0 56px; }
-.la_showcase_badge { display: inline-block; background: var(--la-brand); color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .5px; padding: 7px 16px; border-radius: 999px; margin-bottom: 20px; }
-.la_showcase_title { font-size: 56px; line-height: 1.12; color: var(--la-ink); font-weight: 700; margin-bottom: 6px; }
-.la_showcase_title span { color: var(--la-brand); }
-.la_showcase_sub { font-size: 18px; color: var(--la-brand-dark); font-weight: 600; margin-bottom: 18px; }
-.la_showcase_desc { font-size: 17px; line-height: 1.75; color: var(--la-ink); margin-bottom: 18px; max-width: 560px; }
-.la_showcase_points { list-style: none; padding: 0; margin: 0 0 20px; }
-.la_showcase_points li { position: relative; padding-left: 36px; margin-bottom: 10px; font-size: 16px; line-height: 1.55; color: var(--la-ink); }
-.la_showcase_points li::before { content: "\2713"; position: absolute; left: 0; top: 1px; width: 24px; height: 24px; border-radius: 50%; background: var(--la-brand); color: #fff; font-size: 14px; font-weight: 700; line-height: 24px; text-align: center; }
-.la_showcase_price { font-size: 18px; font-weight: 700; color: var(--la-brand-dark); margin-bottom: 24px; }
-.la_showcase_ctas { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 18px; }
-.la_showcase_btn { display: inline-block; background: var(--la-brand); color: #fff; font-weight: 700; font-size: 16px; padding: 14px 28px; border-radius: 999px; border: 1px solid var(--la-brand); transition: background 200ms ease, transform 200ms ease, box-shadow 200ms ease; }
-.la_showcase_btn:hover { background: var(--la-brand-dark); border-color: var(--la-brand-dark); color: #fff; transform: translateY(-1px); box-shadow: 0 8px 20px rgba(46,138,26,.35); }
-.la_showcase_btn_ghost { background: #fff; color: var(--la-brand-dark); border-color: var(--la-brand); }
-.la_showcase_btn_ghost:hover { background: var(--la-brand); color: #fff; border-color: var(--la-brand); }
-.la_showcase_more { color: var(--la-brand-dark); font-weight: 700; transition: color 180ms ease; }
-.la_showcase_more:hover { color: var(--la-brand); }
-.la_showcase_visual { min-width: 0; }
-.la_showcase_photo { position: relative; background: radial-gradient(circle at 50% 42%, #e9f5e4 0%, #ffffff 70%); border-radius: 28px; padding: 28px 20px 20px; }
-.la_showcase_photo img { width: 100%; height: auto; max-height: 480px; display: block; object-fit: contain; animation: la_showcase_float 6s ease-in-out infinite; }
-.la_showcase_photo a { display: block; }
-.la_showcase_chip { position: absolute; background: #fff; color: var(--la-brand-dark); font-size: 13px; font-weight: 700; padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(46,138,26,.35); box-shadow: 0 6px 18px rgba(0,0,0,.10); }
-.la_showcase_chip_top { top: 18px; left: 8px; }
-.la_showcase_chip_bottom { bottom: 18px; right: 8px; }
-@keyframes la_showcase_float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
-
-/* --- Lure rail: all four lures visible at once --- */
-.la_showcase_lures { border-top: 1px solid rgba(46,138,26,.20); padding: 44px 0 8px; }
-.la_showcase_lures_head { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; margin-bottom: 24px; }
-.la_showcase_lures_head h2 { font-size: 30px; line-height: 1.25; color: var(--la-ink); font-weight: 700; margin-bottom: 6px; }
-.la_showcase_lures_head p { font-size: 15px; line-height: 1.6; color: var(--la-grey); margin: 0; max-width: 720px; }
-.la_lure_cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
-.la_lure_card { background: #fff; border: 1px solid #eeeeee; border-radius: 18px; padding: 18px 18px 20px; transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease; }
-.la_lure_card:hover, .la_lure_card.is_active { transform: translateY(-4px); border-color: var(--la-brand); box-shadow: 0 14px 30px rgba(46,138,26,.18); }
-.la_lure_photo { display: block; background: #fff; border-radius: 12px; overflow: hidden; margin-bottom: 14px; }
-.la_lure_photo img { width: 100%; height: 180px; object-fit: contain; display: block; background: #fff; transition: transform 250ms ease; }
-.la_lure_card:hover .la_lure_photo img { transform: scale(1.04); }
-.la_lure_use { display: inline-block; background: var(--la-brand-soft); color: var(--la-brand-dark); font-size: 12px; font-weight: 700; letter-spacing: .4px; padding: 5px 12px; border-radius: 999px; margin-bottom: 10px; }
-.la_lure_card h3 { font-size: 21px; line-height: 1.3; color: var(--la-ink); font-weight: 700; margin-bottom: 4px; }
-.la_lure_card h3 span { font-size: 14px; font-weight: 600; color: var(--la-grey); }
-.la_lure_note { font-size: 14px; line-height: 1.5; color: var(--la-grey); margin-bottom: 10px; }
-.la_lure_price { font-size: 16px; font-weight: 700; color: var(--la-brand-dark); line-height: 1.55; margin-bottom: 14px; }
-.la_lure_price span { font-weight: 600; color: var(--la-ink); }
-.la_lure_order { color: var(--la-brand-dark); font-weight: 700; transition: color 180ms ease; }
-.la_lure_order:hover { color: var(--la-brand); }
-
-/* --- Company band --- */
-.la_showcase_company { margin-top: 48px; background: #fff; border: 1px solid rgba(46,138,26,.30); border-radius: 24px; box-shadow: 0 12px 32px rgba(46,138,26,.10); padding: 28px 32px; display: grid; grid-template-columns: auto 1fr auto; gap: 28px; align-items: center; }
-.la_showcase_company_brand { display: flex; align-items: center; gap: 16px; }
-.la_showcase_company_brand img { height: 64px; width: auto; display: block; }
-.la_showcase_company_brand h2 { font-size: 24px; line-height: 1.2; color: var(--la-ink); font-weight: 700; margin-bottom: 2px; }
-.la_showcase_company_brand p { font-size: 14px; line-height: 1.5; color: var(--la-grey); margin: 0; }
-.la_showcase_lines { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 10px; }
-.la_showcase_lines li { background: var(--la-brand-soft); color: var(--la-brand-dark); font-size: 14px; font-weight: 700; padding: 8px 14px; border-radius: 999px; }
-.la_showcase_contact { display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.6; }
-.la_showcase_contact a { color: var(--la-brand-dark); font-weight: 600; white-space: nowrap; }
-.la_showcase_contact a:hover { color: var(--la-brand); }
-.la_showcase_btn:focus-visible, .la_showcase_more:focus-visible, .la_lure_order:focus-visible, .la_showcase_contact a:focus-visible { outline: 3px solid rgba(46,138,26,.35); outline-offset: 2px; }
-
+.la_hero { background: #fff; padding: 56px 0 32px; }
+.la_hero_viewport { overflow: hidden; }
+.la_hero_track { display: flex; align-items: stretch; transition: transform 500ms ease; }
+.la_hero_slide { flex: 0 0 100%; min-width: 0; display: flex; }
+.la_hero_grid { flex: 1; display: grid; grid-template-columns: 1.05fr 1fr; gap: 48px; align-items: center; }
+.la_hero_text { padding: 8px 0; }
+.la_hero_badge { display: inline-block; background: var(--la-brand); color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .5px; padding: 7px 16px; border-radius: 999px; margin-bottom: 18px; }
+.la_hero_title { font-size: 42px; line-height: 1.2; color: var(--la-ink); font-weight: 700; margin-bottom: 4px; }
+.la_hero_sub { font-size: 17px; color: var(--la-brand-dark); font-weight: 600; margin-bottom: 18px; }
+.la_hero_desc { font-size: 17px; line-height: 1.7; color: var(--la-ink); margin-bottom: 16px; }
+.la_hero_price { font-size: 18px; font-weight: 700; color: var(--la-brand-dark); margin-bottom: 24px; }
+.la_hero_ctas { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.la_hero_btn { display: inline-block; background: var(--la-brand); color: #fff; font-weight: 700; font-size: 16px; padding: 14px 28px; border-radius: 999px; border: 1px solid var(--la-brand); transition: background 200ms ease, transform 200ms ease, box-shadow 200ms ease; }
+.la_hero_btn:hover { background: var(--la-brand-dark); border-color: var(--la-brand-dark); color: #fff; transform: translateY(-1px); box-shadow: 0 8px 20px rgba(46,138,26,.35); }
+.la_hero_btn_ghost { background: #fff; color: var(--la-brand-dark); border-color: var(--la-brand); }
+.la_hero_btn_ghost:hover { background: var(--la-brand); color: #fff; border-color: var(--la-brand); }
+.la_hero_more { color: var(--la-brand-dark); font-weight: 700; transition: color 180ms ease; }
+.la_hero_more:hover { color: var(--la-brand); }
+/* FIX — even image panels (2026-12-07): the trap photo's own background is
+   light grey (corners ~#ececf0, sampled from images/trap-hanging.jpg), which
+   showed as an uneven grey patch on the white page. Every slide now uses ONE
+   identical fixed-height pure-white panel; each image is centred with
+   object-fit: contain, never cropped or stretched; the trap photo gets a
+   gentle brightness lift so its baked-in grey reads as white. */
+.la_hero_image { background: #fff; height: 440px; display: flex; align-items: center; justify-content: center; min-width: 0; }
+.la_hero_image img { width: auto; height: auto; max-width: 100%; max-height: 440px; display: block; object-fit: contain; }
+/* Trap photo only: lift its light-grey baked-in background to white. */
+.la_hero_image_trap img { filter: brightness(1.07) contrast(0.99); }
+.la_hero_image_logo { padding: 24px; }
+.la_hero_image_logo img { max-width: 420px; max-height: 320px; }
+/* Slide 2: lure list + 2x2 lure photo grid */
+.la_hero_lures { list-style: none; padding: 0; margin: 0 0 14px; }
+.la_hero_lures li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; padding: 10px 0; border-bottom: 1px solid rgba(46,138,26,.18); font-size: 16px; line-height: 1.5; }
+.la_hero_lures li:last-child { border-bottom: 0; }
+.la_hero_lure_name { font-weight: 700; color: var(--la-ink); }
+.la_hero_lure_name em { font-style: normal; font-weight: 400; color: var(--la-grey); font-size: 14px; }
+.la_hero_lure_price { font-weight: 700; color: var(--la-brand-dark); margin-left: auto; }
+.la_hero_lure_note { width: 100%; font-size: 14px; color: var(--la-grey); }
+.la_hero_pack { font-size: 15px; font-weight: 600; color: var(--la-ink); margin-bottom: 22px; }
+.la_hero_lure_grid { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 12px; height: 440px; width: 100%; }
+.la_hero_lure_grid figure { margin: 0; background: #fff; border: 1px solid rgba(46,138,26,.25); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; min-height: 0; }
+.la_hero_lure_grid figure img { width: 100%; flex: 1 1 0; min-height: 0; object-fit: contain; display: block; background: #fff; }
+.la_hero_lure_grid figcaption { text-align: center; font-weight: 700; font-size: 15px; color: var(--la-brand-dark); padding: 8px 4px 10px; border-top: 1px solid rgba(46,138,26,.15); }
+/* Slide 3: company contact lines */
+.la_hero_contact { list-style: none; padding: 0; margin: 0 0 26px; font-size: 16px; line-height: 1.9; color: var(--la-ink); }
+.la_hero_contact a { color: var(--la-brand-dark); font-weight: 600; }
+.la_hero_contact a:hover { color: var(--la-brand); }
+/* Controls: < dots > below the slider */
+.la_hero_controls { display: flex; align-items: center; justify-content: center; gap: 18px; padding: 28px 0 4px; }
+.la_hero_arrow { width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--la-brand); background: #fff; color: var(--la-brand-dark); font-size: 26px; line-height: 1; cursor: pointer; transition: background 200ms ease, color 200ms ease, transform 200ms ease, box-shadow 200ms ease; }
+.la_hero_arrow:hover { background: var(--la-brand); color: #fff; transform: translateY(-1px); box-shadow: 0 8px 20px rgba(46,138,26,.35); }
+.la_hero_arrow:focus-visible, .la_hero_dot:focus-visible, .la_hero_btn:focus-visible { outline: 3px solid rgba(46,138,26,.35); outline-offset: 2px; }
+.la_hero_dots { display: flex; align-items: center; gap: 10px; }
+.la_hero_dot { width: 11px; height: 11px; padding: 0; border: 0; border-radius: 999px; background: rgba(46,138,26,.30); cursor: pointer; transition: background 200ms ease, width 200ms ease; }
+.la_hero_dot:hover { background: rgba(46,138,26,.55); }
+.la_hero_dot.is_active { width: 30px; background: var(--la-brand); }
 @media (max-width: 991px) {
-  .la_showcase { padding: 36px 0 28px; }
-  .la_showcase_hero { grid-template-columns: 1fr; gap: 32px; padding-bottom: 40px; }
-  .la_showcase_title { font-size: 38px; }
-  .la_showcase_photo img { max-height: 360px; }
-  .la_lure_cards { grid-template-columns: 1fr 1fr; }
-  .la_showcase_company { grid-template-columns: 1fr; gap: 20px; padding: 24px; }
+  .la_hero { padding: 36px 0 24px; }
+  .la_hero_grid { grid-template-columns: 1fr; gap: 28px; }
+  .la_hero_title { font-size: 32px; }
+  .la_hero_image { height: 320px; }
+  .la_hero_image img { max-height: 320px; }
+  .la_hero_lure_grid { height: 320px; }
   .main_slider { margin-top: 120px; }
 }
 @media (max-width: 560px) {
-  .la_lure_cards { grid-template-columns: 1fr; }
-  .la_showcase_title { font-size: 32px; }
-  .la_showcase_chip_bottom { display: none; }
+  .la_hero_image { height: 260px; }
+  .la_hero_image img { max-height: 260px; }
+  .la_hero_lure_grid { height: 260px; gap: 8px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .la_showcase_photo img { animation: none; }
-  .la_lure_card, .la_lure_photo img, .la_showcase_btn { transition: none; }
+  .la_hero_track, .la_hero_btn, .la_hero_arrow, .la_hero_dot { transition: none; }
 }
