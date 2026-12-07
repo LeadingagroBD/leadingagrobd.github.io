@@ -1,11 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" role="img" aria-label="Leading Agro">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000" role="img" aria-label="Leading Agro">
   <title>Leading Agro</title>
-  <circle cx="180" cy="100" r="97" fill="#F58220"/>
-  <!-- single medium green leaf above the D of Leading -->
-  <path d="M166 24 C184 30 191 48 178 59 C165 53 159 38 166 24 Z" fill="#2E9E4F"/>
-  <path d="M168 58 C172 48 176 40 182 34" fill="none" stroke="#1E7A34" stroke-width="2" stroke-linecap="round"/>
-  <!-- Leading; the i renders with a white dot above it on the orange -->
-  <text x="180" y="108" text-anchor="middle" font-family="Poppins, Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF">Leading</text>
-  <!-- Agro, centred below Leading at half the size, with a gap -->
-  <text x="180" y="152" text-anchor="middle" font-family="Poppins, Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="3" fill="#FFFFFF">Agro</text>
+  <rect width="2000" height="2000" fill="#FFFFFF"/>
+  <!-- two green leaves above the g of Leading -->
+  <path d="M1468 852 C1468 742 1548 694 1632 716 C1622 806 1550 862 1468 852 Z" fill="#2e8a1a"/>
+  <path d="M1640 852 C1640 706 1752 640 1864 684 C1844 800 1748 862 1640 852 Z" fill="#2e8a1a"/>
+  <path d="M1620 852 C1640 800 1660 760 1690 730" fill="none" stroke="#256e15" stroke-width="10" stroke-linecap="round"/>
+  <!-- Leading in dark slate -->
+  <text x="1000" y="1110" text-anchor="middle" font-family="'Arial Rounded MT Bold', Nunito, 'Helvetica Neue', Arial, sans-serif" font-size="340" font-weight="800" fill="#2B2F36">Leading</text>
+  <!-- agro in brand green, centred below Leading -->
+  <text x="1000" y="1450" text-anchor="middle" font-family="'Arial Rounded MT Bold', Nunito, 'Helvetica Neue', Arial, sans-serif" font-size="320" font-weight="800" fill="#2e8a1a">agro</text>
 </svg>

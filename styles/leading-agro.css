@@ -1,18 +1,18 @@
-/* Leading Agro — brand polish (orange + green), loaded after the template styles.
+/* Leading Agro — brand polish (green #2e8a1a), loaded after the template styles.
    Business name is always just "Leading Agro". */
 
 :root {
-  --la-orange: #F58220;
-  --la-orange-dark: #D96C0A;
-  --la-orange-soft: #FFF3E0;
-  --la-green: #2E7D32;
+  --la-brand: #2e8a1a;
+  --la-brand-dark: #256e15;
+  --la-brand-soft: #e9f5e4;
+  --la-green: #2e8a1a;
   --la-green-dark: #1E3A24;
   --la-green-soft: #E8F5E9;
   --la-ink: #1E1E27;
   --la-grey: #5F6368;
 }
 
-/* Header logo: the orange Leading Agro mark */
+/* Header logo: the Leading Agro mark */
 .brand-logo-dark,
 .logo_container img {
   height: 64px !important;
@@ -26,14 +26,14 @@
 
 /* Top bar: deep green instead of near-black */
 .top_nav { background: var(--la-green-dark); }
-.top_nav_left { color: #FFD9B0; }
+.top_nav_left { color: #d9f0cf; }
 .currency, .account { background: var(--la-green-dark); }
 
 /* Navigation */
-.navbar_menu li a:hover { color: var(--la-orange-dark); }
+.navbar_menu li a:hover { color: var(--la-brand-dark); }
 .navbar_menu li a { font-size: 14px; }
-.checkout a { background: var(--la-orange-soft); }
-.checkout a:hover { color: var(--la-orange-dark); }
+.checkout a { background: var(--la-brand-soft); }
+.checkout a:hover { color: var(--la-brand-dark); }
 
 /* Hero: readable text over the video */
 .main_slider_content {
@@ -42,28 +42,28 @@
   border-radius: 18px;
   max-width: 640px;
 }
-.main_slider_content h5 { color: #FFD9B0; letter-spacing: 4px; }
+.main_slider_content h5 { color: #d9f0cf; letter-spacing: 4px; }
 .main_slider_content h1 { font-size: 44px; line-height: 1.25; }
 
-/* Buttons: orange instead of template red */
+/* Buttons: brand green instead of template red */
 .red_button,
 .newsletter_submit_btn {
-  background: var(--la-orange) !important;
+  background: var(--la-brand) !important;
   border-radius: 999px !important;
 }
 .red_button:hover,
 .newsletter_submit_btn:hover {
-  background: var(--la-orange-dark) !important;
+  background: var(--la-brand-dark) !important;
 }
 .red_button a { color: #fff; }
 
-/* Section titles: orange underline accent */
+/* Section titles: brand-green underline accent */
 .section_title h2::after {
   content: "";
   display: block;
   width: 64px;
   height: 4px;
-  background: var(--la-orange);
+  background: var(--la-brand);
   margin: 12px auto 0;
   border-radius: 2px;
 }
@@ -87,7 +87,7 @@
 }
 .product_image img { border-radius: 16px 16px 0 0; }
 .product_name a { color: var(--la-ink); font-size: 17px; }
-.product_name a:hover { color: var(--la-orange-dark); }
+.product_name a:hover { color: var(--la-brand-dark); }
 .la_category_desc {
   color: var(--la-grey);
   font-size: 14px;
@@ -104,15 +104,15 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, var(--la-orange-soft), var(--la-green-soft));
+  background: linear-gradient(135deg, var(--la-brand-soft), var(--la-green-soft));
 }
 .la_icon_tile a { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; }
-.la_icon_tile i { font-size: 76px; color: var(--la-orange); }
+.la_icon_tile i { font-size: 76px; color: var(--la-brand); }
 .la_icon_tile_green i { color: var(--la-green); }
 
 /* Benefit strip */
-.benefit { background: var(--la-orange-soft); }
-.benefit_icon i { color: var(--la-orange); }
+.benefit { background: var(--la-brand-soft); }
+.benefit_icon i { color: var(--la-brand); }
 .benefit_content h6 { color: var(--la-ink); }
 
 /* Contact banner / newsletter band */
@@ -122,16 +122,16 @@
 /* Footer */
 .footer { background: var(--la-green-dark); }
 .footer_nav li a, .footer .cr, .footer .cr a { color: #B9C4BB; }
-.footer_nav li a:hover, .footer .cr a:hover { color: #FFD9B0; }
+.footer_nav li a:hover, .footer .cr a:hover { color: #d9f0cf; }
 
 /* Sidebar help card (categories page) */
 .la_help_card {
-  background: var(--la-orange-soft);
+  background: var(--la-brand-soft);
   border-radius: 12px;
   padding: 18px;
 }
 .la_help_card p { color: var(--la-ink); font-size: 14px; }
-.la_help_card a { color: var(--la-orange-dark); }
+.la_help_card a { color: var(--la-brand-dark); }
 
 /* ---- Round 2 polish: rhythm, alignment, real actions only ---- */
 
@@ -142,14 +142,14 @@
 
 /* Header: active page + a real call button instead of dead icons */
 .navbar_menu li a { padding-bottom: 4px; border-bottom: 2px solid transparent; }
-.navbar_menu li.active a { color: var(--la-orange-dark); border-bottom-color: var(--la-orange); }
+.navbar_menu li.active a { color: var(--la-brand-dark); border-bottom-color: var(--la-brand); }
 .la_call a {
   display: inline-flex; align-items: center; gap: 8px;
-  background: var(--la-orange); color: #fff !important;
+  background: var(--la-brand); color: #fff !important;
   padding: 10px 18px; border-radius: 999px; font-weight: 700; font-size: 14px;
   white-space: nowrap;
 }
-.la_call a:hover { background: var(--la-orange-dark); color: #fff !important; }
+.la_call a:hover { background: var(--la-brand-dark); color: #fff !important; }
 .navbar_user { display: flex; align-items: center; }
 
 /* Hero: video fills the frame, text stays readable */
@@ -159,7 +159,7 @@
 .shop_now_button a { font-size: 15px; }
 
 /* Product cards: aligned images, roomy info, clear call action */
-.product_image { height: 235px; overflow: hidden; background: var(--la-orange-soft); }
+.product_image { height: 235px; overflow: hidden; background: var(--la-brand-soft); }
 .product_image img { width: 100%; height: 235px; object-fit: cover; display: block; }
 .product_info { padding: 18px 18px 20px; text-align: center; }
 .product_name { margin-bottom: 2px; }
@@ -172,7 +172,7 @@
 .la_why .la_section_sub { color: #B9C4BB; text-align: center; margin-bottom: 32px; }
 .la_why_grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .la_why_card { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14); border-radius: 16px; padding: 28px 24px; text-align: center; }
-.la_why_card i { font-size: 40px; color: #FFD9B0; }
+.la_why_card i { font-size: 40px; color: #d9f0cf; }
 .la_why_card h3 { color: #fff; font-size: 19px; margin: 14px 0 8px; }
 .la_why_card p { color: #D7DEDA; font-size: 15px; line-height: 1.6; margin: 0; }
 
@@ -183,14 +183,14 @@
 /* Categories page */
 .product_section_container { padding-top: 32px; }
 .sidebar_title h5 { color: var(--la-ink); }
-.sidebar_categories li a:hover { color: var(--la-orange-dark); }
+.sidebar_categories li a:hover { color: var(--la-brand-dark); }
 .la_result_count { color: var(--la-grey); font-size: 15px; padding: 8px 0 20px; }
 .la_result_count b { color: var(--la-ink); }
 
 /* Contact page */
 .contact_contents h1, .get_in_touch_contents h1 { font-size: 30px; color: var(--la-ink); }
 .form_input, .input_message { border-radius: 10px !important; }
-.form_input:focus, .input_message:focus { border-color: var(--la-orange) !important; outline: none; box-shadow: 0 0 0 3px rgba(245,130,32,.18); }
+.form_input:focus, .input_message:focus { border-color: var(--la-brand) !important; outline: none; box-shadow: 0 0 0 3px rgba(46,138,26,.20); }
 
 /* Footer breathing room */
 .footer { padding-top: 40px; }
@@ -217,7 +217,7 @@
 /* Fruit fly lures: two groups, four separate products */
 .la_lure_section { padding: 56px 0 64px; background: #FFFDF8; }
 .la_group_title { font-size: 22px; color: var(--la-ink); margin: 28px 0 18px; }
-.la_group_title i { color: var(--la-orange); margin-right: 8px; }
+.la_group_title i { color: var(--la-brand); margin-right: 8px; }
 .la_group_title .fa-leaf { color: var(--la-green); }
 .la_lure_grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
 .la_lure_grid .product-item { width: 100% !important; float: none !important; }
@@ -235,7 +235,7 @@
 .la_lightbox { position: fixed; inset: 0; z-index: 9999; background: rgba(0,0,0,.85); align-items: center; justify-content: center; padding: 20px; }
 .la_lightbox_inner { position: relative; max-width: 900px; width: 100%; text-align: center; }
 .la_lightbox_inner img { max-width: 100%; max-height: 78vh; border-radius: 8px; }
-.la_lightbox_back { display: inline-block; margin-top: 14px; background: var(--la-orange); color: #fff; border: 0; padding: 10px 22px; font-size: 16px; border-radius: 30px; cursor: pointer; }
+.la_lightbox_back { display: inline-block; margin-top: 14px; background: var(--la-brand); color: #fff; border: 0; padding: 10px 22px; font-size: 16px; border-radius: 30px; cursor: pointer; }
 .la_lightbox_close { position: absolute; top: -14px; right: -6px; width: 38px; height: 38px; border-radius: 50%; border: 0; background: #fff; color: #222; font-size: 18px; cursor: pointer; }
 /* Lure size (measurement) photo under the lure heading */
 .la_size_note { text-align: center; margin: 6px auto 18px; max-width: 640px; }
@@ -249,3 +249,71 @@
 .la_lightbox_nav { margin-top: 8px; }
 .la_lightbox_arrow { background: rgba(255,255,255,.2); color: #fff; border: 0; width: 38px; height: 38px; border-radius: 50%; font-size: 24px; line-height: 1; cursor: pointer; }
 .la_lightbox_count { color: #fff; font-size: 14px; margin: 0 12px; }
+
+/* Template tomato-red link accent: use the brand green instead */
+p a:hover, p a:active { color: var(--la-brand-dark); }
+::selection { color: var(--la-brand-dark); }
+
+/* ---- Footer social: labelled pills in the brand green ---- */
+.la_footer_social { padding: 8px 0 4px; }
+.la_footer_social_title {
+  color: #d9f0cf; font-size: 13px; font-weight: 700;
+  letter-spacing: 2px; text-transform: uppercase;
+  margin: 0 0 14px; text-align: center;
+}
+.la_social {
+  list-style: none; margin: 0; padding: 0;
+  display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;
+}
+.la_social li { margin: 0; }
+.la_social_link {
+  display: inline-flex; align-items: center; gap: 10px;
+  min-height: 48px; padding: 8px 18px 8px 8px; border-radius: 999px;
+  background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18);
+  color: #fff !important; text-decoration: none;
+  transition: background .2s ease, border-color .2s ease, transform .2s ease;
+}
+.la_social_link:hover, .la_social_link:focus-visible {
+  background: var(--la-brand); border-color: var(--la-brand);
+  color: #fff !important; transform: translateY(-2px);
+}
+.la_social_link:focus-visible { outline: 3px solid rgba(255,255,255,.75); outline-offset: 2px; }
+.la_social_icon {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 32px; height: 32px; border-radius: 50%;
+  background: var(--la-brand); color: #fff; font-size: 16px; flex: 0 0 auto;
+}
+.la_social_icon_x { font-weight: 800; font-size: 17px; }
+.la_social_label { font-size: 15px; font-weight: 600; line-height: 1; white-space: nowrap; }
+/* Light-background variant (contact page "Follow us" block) */
+.la_social--light .la_social_link {
+  background: var(--la-brand-soft); border-color: rgba(46,138,26,.30);
+  color: var(--la-ink) !important;
+}
+.la_social--light .la_social_link:hover, .la_social--light .la_social_link:focus-visible {
+  background: var(--la-brand); border-color: var(--la-brand); color: #fff !important;
+}
+.la_social--light .la_social_link:focus-visible { outline-color: rgba(46,138,26,.55); }
+@media (min-width: 992px) {
+  .la_footer_social_title { text-align: right; }
+  .la_social { justify-content: flex-end; }
+  .la_social--light { justify-content: flex-start; }
+}
+
+/* ---- Footer polish ---- */
+.footer { padding-top: 48px; padding-bottom: 28px; }
+.footer_nav li a { font-size: 15px; padding: 8px 10px; }
+.footer .cr { border-top: 1px solid rgba(255,255,255,.12); padding-top: 20px; margin-top: 28px; }
+
+/* ---- Design polish: typography, buttons, cards ---- */
+body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; }
+.red_button, .la_call a, .la_lightbox_back, .newsletter_submit_btn {
+  transition: background .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+.red_button:hover, .newsletter_submit_btn:hover { box-shadow: 0 8px 20px rgba(46,138,26,.35); }
+.la_call a:hover { box-shadow: 0 8px 20px rgba(46,138,26,.35); }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 3px solid rgba(46,138,26,.45); outline-offset: 2px;
+}
+.product { transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease; }
+.product:hover { border-color: rgba(46,138,26,.35); }
