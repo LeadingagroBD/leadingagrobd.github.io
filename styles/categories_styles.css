@@ -102,11 +102,11 @@ a, a:hover, a:visited, a:active, a:link
 p a:active
 {
 	position: relative;
-	color: #FF6347;
+	color: #2e8a1a;
 }
 p a:hover
 {
-	color: #FF6347;
+	color: #2e8a1a;
 	background: #1b701b47;
 }
 p a:hover::after
@@ -116,7 +116,7 @@ p a:hover::after
 ::selection
 {
 	background: #1b701b47;
-	color: #FF6347;
+	color: #256e15;
 }
 p::selection
 {
@@ -177,7 +177,7 @@ h6::selection
 }
 .form-control
 {
-	color: #db5246;
+	color: #1e1e27;
 }
 section
 {
@@ -356,7 +356,7 @@ section
 }
 .currency_selection li a:hover
 {
-	color: #b5aec4;
+	color: #2e8a1a;
 }
 .currency_selection li:last-child a
 {
@@ -437,7 +437,7 @@ section
 }
 .language_selection li a:hover
 {
-	color: #b5aec4;
+	color: #2e8a1a;
 }
 .language_selection li:last-child a
 {
@@ -516,7 +516,7 @@ section
 }
 .account_selection li a:hover
 {
-	color: #b5aec4;
+	color: #2e8a1a;
 }
 .account_selection li:last-child a
 {
@@ -565,7 +565,7 @@ section
 }
 .navbar_menu li a:hover
 {
-	color: #b5aec4;
+	color: #2e8a1a;
 }
 .navbar_user
 {
@@ -598,7 +598,7 @@ section
 }
 .navbar_user li a:hover
 {
-	color: #b5aec4;
+	color: #2e8a1a;
 }
 .checkout a
 {
@@ -647,7 +647,7 @@ section
 }
 .hamburger_container:hover i
 {
-	color: #b5aec4;
+	color: #2e8a1a;
 }
 .hamburger_menu
 {
@@ -704,7 +704,7 @@ section
 }
 .hamburger_close:hover i
 {
-	color: #b5aec4;
+	color: #2e8a1a;
 }
 .hamburger_menu_content
 {
@@ -732,7 +732,7 @@ section
 }
 .menu_item > a:hover
 {
-	color: #b5aec4;
+	color: #2e8a1a;
 }
 .menu_item > a > i
 {
@@ -782,7 +782,7 @@ section
 }
 .menu_selection li a:hover
 {
-	color: #b5aec4;
+	color: #2e8a1a;
 }
 .menu_selection li:last-child a
 {
@@ -837,7 +837,7 @@ section
 }
 .red_button:hover
 {
-	background: #FE7C7F !important;
+	background: #256e15 !important;
 }
 .red_button a
 {
@@ -982,7 +982,7 @@ section
 }
 .product_sorting li ul li span:hover
 {
-	color: #b5aec4;
+	color: #2e8a1a;
 }
 .product_sorting li ul li:last-child span
 {
@@ -1067,7 +1067,7 @@ section
 }
 .page_selection li a:hover
 {
-	color: #b5aec4;
+	color: #2e8a1a;
 }
 .page_current:hover .page_selection
 {
@@ -1093,7 +1093,7 @@ section
 }
 .page_next:hover i
 {
-	color: #b5aec4;
+	color: #2e8a1a;
 }
 .page_next i
 {
@@ -1173,7 +1173,7 @@ section
 }
 .sidebar_categories li.active:hover a
 {
-	color: #164f1e;
+	color: #2e8a1a;
 }
 .sidebar_categories li a
 {
@@ -1183,7 +1183,7 @@ section
 }
 .sidebar_categories li a:hover
 {
-	color: #b5aec4;
+	color: #2e8a1a;
 }
 .sidebar_categories li a span
 {
@@ -1216,7 +1216,7 @@ section
 }
 .filter_button:hover
 {
-	background: #34343f;
+	background: #2e8a1a;
 }
 .filter_button span
 {
@@ -1326,7 +1326,7 @@ section
 }
 .product-item:hover::after
 {
-	box-shadow: 0 25px 29px rgba(63, 78, 100, 0.15);
+	box-shadow: 0 25px 29px rgba(46, 138, 26, 0.18);
 	border: solid 2px rgba(235,235,235,1);
 }
 .product
@@ -1360,7 +1360,7 @@ section
 }
 .product_name:hover a
 {
-	color: #b5aec4;
+	color: #2e8a1a;
 }
 .discount .product_info .product_price
 {
@@ -1500,7 +1500,7 @@ section
 }
 .favorite:hover::after
 {
-	color: #164f1e;
+	color: #2e8a1a;
 }
 
 /*********************************
@@ -1595,7 +1595,7 @@ section
 }
 #newsletter_email:focus
 {
-	border: solid 1px #7f7f7f !important;
+	border: solid 1px #2e8a1a !important;
 	box-shadow: none !important;
 }
 :focus
@@ -1646,7 +1646,7 @@ section
 }
 .newsletter_submit_btn:hover
 {
-	background: #FE7C7F;
+	background: #256e15;
 }
 
 /*********************************
@@ -1683,7 +1683,7 @@ section
 }
 .footer_nav li a:hover, .cr a, .cr i
 {
-	color: #164f1e;
+	color: #d9f0cf;
 }
 .footer_social
 {
@@ -1714,5 +1714,5 @@ section
 }
 .footer_social ul li a:hover
 {
-	color: #164f1e;
+	color: #d9f0cf;
 }

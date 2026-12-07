@@ -317,3 +317,112 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 .product { transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease; }
 .product:hover { border-color: rgba(46,138,26,.35); }
+
+/* ---- Round 3: world-class hover, menus & whole-site brand touch (#2e8a1a) ---- */
+
+/* One consistent motion language for everything interactive */
+a, button, input, textarea, select,
+.navbar_menu li a, .menu_item a, .la_social_link, .product,
+.product_image img, .benefit_item, .la_why_card, .la_help_card,
+.filter_button, .message_submit_btn, .deal_ofthe_week_button,
+.page_selection li a, .grid_sorting_button, .tab span {
+  transition: color 180ms ease, background-color 180ms ease,
+    border-color 180ms ease, box-shadow 200ms ease, transform 200ms ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+
+/* Fixed header: a whisper of brand green under the bar */
+.header { box-shadow: 0 1px 0 rgba(46,138,26,.18), 0 8px 24px rgba(20,40,22,.06); }
+
+/* Main navigation: animated brand underline, clear active state */
+.navbar_menu li a { position: relative; }
+.navbar_menu li a::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -2px; height: 2px;
+  background: var(--la-brand); border-radius: 2px;
+  transform: scaleX(0); transform-origin: left; transition: transform 200ms ease;
+}
+.navbar_menu li a:hover::after, .navbar_menu li.active a::after { transform: scaleX(1); }
+.navbar_menu li a:hover { color: var(--la-brand); }
+.navbar_user li a:hover { color: var(--la-brand); }
+.checkout a:hover { background: var(--la-brand-soft); color: var(--la-brand-dark); border-color: rgba(46,138,26,.35); }
+
+/* Top-bar dropdowns: brand hover with a soft green wash */
+.currency_selection li a:hover, .language_selection li a:hover,
+.account_selection li a:hover {
+  color: var(--la-brand-dark) !important; background: var(--la-brand-soft);
+}
+
+/* Mobile slide-in menu: brand hover, gentle slide */
+.hamburger_container:hover i, .hamburger_close:hover i { color: var(--la-brand); }
+.menu_item > a:hover { color: var(--la-brand); padding-left: 6px; }
+.menu_item > a { transition: color 180ms ease, padding-left 180ms ease; }
+.menu_selection li a:hover { color: var(--la-brand-dark); }
+.menu_item.active > a, .menu_item > a:focus-visible { color: var(--la-brand-dark); }
+
+/* Buttons: lift + brand shadow on hover; ghost buttons fill with brand */
+.red_button:hover, .newsletter_submit_btn:hover, .la_call a:hover,
+.la_lightbox_back:hover, .message_submit_btn:hover, .deal_ofthe_week_button:hover {
+  transform: translateY(-1px);
+}
+.filter_button {
+  background: var(--la-brand); color: #fff; border: 1px solid var(--la-brand);
+  border-radius: 999px; transition: background .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+.filter_button:hover { background: var(--la-brand-dark); color: #fff; box-shadow: 0 8px 20px rgba(46,138,26,.35); transform: translateY(-1px); }
+.message_submit_btn, .deal_ofthe_week_button { border-radius: 999px; }
+.grid_sorting_button:hover { color: var(--la-brand-dark); }
+.grid_sorting_button.active { color: var(--la-brand-dark); border-bottom-color: var(--la-brand); }
+
+/* Product cards: image zooms gently, card lifts, border turns brand green */
+.product:hover .product_image img { transform: scale(1.06); }
+.product_image img { transition: transform 250ms ease; }
+.product_name a { transition: color 180ms ease; }
+.add_to_cart_button a:hover { color: var(--la-brand-dark); }
+.favorite:hover::after { color: var(--la-brand); }
+.la_lure_grid .product:hover { border-color: rgba(46,138,26,.45); }
+
+/* Pagination & sorting: brand hover */
+.page_selection li a:hover, .page_next:hover i { color: var(--la-brand); }
+.page_selection li a { transition: color 180ms ease; }
+.product_sorting li ul li span:hover { color: var(--la-brand-dark); }
+
+/* Sidebar: categories slide a touch and turn brand green on hover */
+.sidebar_categories li a { transition: color 180ms ease, padding-left 180ms ease; }
+.sidebar_categories li a:hover { color: var(--la-brand-dark); padding-left: 4px; }
+.sidebar_categories li.active a { color: var(--la-brand-dark); }
+
+/* Benefit strip & "Why Leading Agro" cards: icon and card respond on hover */
+.benefit_item:hover .benefit_icon i { color: var(--la-brand-dark); transform: scale(1.1); }
+.benefit_icon i { transition: color 180ms ease, transform 200ms ease; }
+.la_why_card { transition: transform 200ms ease, border-color 200ms ease, background 200ms ease; }
+.la_why_card:hover { transform: translateY(-4px); border-color: rgba(255,255,255,.35); background: rgba(255,255,255,.12); }
+.la_help_card { transition: box-shadow 200ms ease, border-color 200ms ease; }
+.la_help_card:hover { box-shadow: 0 8px 20px rgba(46,138,26,.16); border: 1px solid rgba(46,138,26,.30); }
+
+/* Forms: hover tints the border brand green, focus keeps the brand ring */
+.form_input:hover, .input_message:hover, textarea:hover { border-color: rgba(46,138,26,.55) !important; }
+
+/* Footer: nav links get a brand underline on hover; social icon inverts on hover */
+.footer_nav li a { position: relative; transition: color 180ms ease; }
+.footer_nav li a:hover { color: #d9f0cf; }
+.la_social_link:hover .la_social_icon { background: #fff; color: var(--la-brand-dark); }
+.la_social_icon { transition: background 180ms ease, color 180ms ease, transform 200ms ease; }
+.la_social_link:hover .la_social_icon { transform: scale(1.06); }
+.footer .cr a:hover { color: #d9f0cf; }
+
+/* Text selection & scrollbar carry the brand green */
+::selection { background: rgba(46,138,26,.22); color: var(--la-brand-dark); }
+html { scrollbar-color: var(--la-brand) var(--la-brand-soft); }
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: var(--la-brand-soft); }
+::-webkit-scrollbar-thumb { background: var(--la-brand); border-radius: 6px; }
+::-webkit-scrollbar-thumb:hover { background: var(--la-brand-dark); }
+
+/* Small screens: social pills and nav stay roomy and tappable */
+@media (max-width: 480px) {
+  .la_social_link { padding: 8px 14px 8px 8px; min-height: 46px; }
+  .la_social_label { font-size: 14px; }
+  .navbar_menu li a { font-size: 13px; }
+}
