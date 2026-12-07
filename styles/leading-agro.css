@@ -143,15 +143,15 @@
 /* Header: active page + a real call button instead of dead icons */
 .navbar_menu li a { padding-bottom: 4px; border-bottom: 2px solid transparent; }
 .navbar_menu li.active a { color: var(--la-brand-dark); border-bottom-color: var(--la-brand); }
-/* Header Call button: WhatsApp chat — brand-green pill, icon + "Call" */
+/* Header Call button: WhatsApp chat — brand-green icon-only button */
 .la_call a {
-  display: inline-flex; align-items: center; gap: 8px;
+  display: inline-flex; align-items: center; justify-content: center; gap: 0;
   background: var(--la-brand); color: #fff !important;
-  padding: 10px 18px; border-radius: 999px; font-weight: 700; font-size: 14px;
+  width: 44px; height: 44px; padding: 0; border-radius: 50%; font-size: 14px;
   border: 1px solid var(--la-brand); white-space: nowrap;
   transition: background 200ms ease, transform 200ms ease, box-shadow 200ms ease;
 }
-.la_call a i { font-size: 16px; }
+.la_call a i { font-size: 20px; }
 .la_call a:hover { background: var(--la-brand-dark); border-color: var(--la-brand-dark); color: #fff !important; }
 .la_call a:focus-visible { outline: 3px solid rgba(46,138,26,.35); outline-offset: 2px; }
 .navbar_user { display: flex; align-items: center; }
@@ -203,7 +203,7 @@
 /* Mobile */
 @media (max-width: 992px) {
   .la_why_grid { grid-template-columns: 1fr; }
-  .la_call a { padding: 8px 14px; font-size: 13px; }
+  .la_call a { width: 44px; height: 44px; padding: 0; }
 }
 @media (max-width: 768px) {
   .brand-logo-dark, .logo_container img { height: 52px !important; }
@@ -429,7 +429,7 @@ html { scrollbar-color: var(--la-brand) var(--la-brand-soft); }
   .la_social_link { padding: 8px 14px 8px 8px; min-height: 46px; }
   .la_social_label { font-size: 14px; }
   .navbar_menu li a { font-size: 13px; }
-  .la_call a { padding: 8px 14px; font-size: 13px; gap: 6px; }
+  .la_call a { width: 44px; height: 44px; padding: 0; gap: 0; }
 }
 
 /* Featured Product Banner — Fruit Fly Trap */
