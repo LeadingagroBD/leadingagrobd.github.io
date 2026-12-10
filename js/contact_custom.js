@@ -42,7 +42,6 @@ jQuery(document).ready(function($)
 	});
 
 	initMenu();
-	initGoogleMap();
 
 	function setHeader()
 	{
