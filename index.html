@@ -47,11 +47,250 @@
 {
   "@context": "https://schema.org",
   "@graph": [
-    {"@type": "Product", "name": "Fruit Fly Trap — ফ্রুট ফ্লাই ট্র্যাপ", "description": "Yellow-lid clear container fruit fly trap for fruit and vegetable crops in Bangladesh. Lure inside attracts and traps fruit flies.", "image": "https://leadingagrobd.github.io/images/trap-hanging.jpg", "brand": {"@type": "Brand", "name": "Leading Agro"}, "category": "Fruit Fly Trap"},
-    {"@type": "Product", "name": "Easy Fruit Lure — ইজি ফ্রুট লিউর", "description": "Pheromone lure for fruit fly control in fruit crops. 2 lures per packet.", "image": "https://leadingagrobd.github.io/images/lure-easy.webp", "brand": {"@type": "Brand", "name": "Leading Agro"}, "category": "Pheromone Lure", "offers": {"@type": "Offer", "price": "140", "priceCurrency": "BDT", "availability": "https://schema.org/InStock"}},
-    {"@type": "Product", "name": "Future Fruit Lure — ফিউচার ফ্রুট লিউর", "description": "Methyl eugenol 0.5 ml per lure pheromone lure for mango, guava, orange and other fruit crops. 2 lures per packet.", "image": "https://leadingagrobd.github.io/images/lure-future.webp", "brand": {"@type": "Brand", "name": "Leading Agro"}, "category": "Pheromone Lure", "offers": {"@type": "Offer", "price": "70", "priceCurrency": "BDT", "availability": "https://schema.org/InStock"}},
-    {"@type": "Product", "name": "Agent Lure — এজেন্ট লিউর", "description": "Pheromone lure for fruit fly control in vegetable crops such as bitter gourd, pointed gourd, cucumber and bottle gourd. 2 lures per packet.", "image": "https://leadingagrobd.github.io/images/lure-agent.webp", "brand": {"@type": "Brand", "name": "Leading Agro"}, "category": "Pheromone Lure", "offers": {"@type": "Offer", "price": "70", "priceCurrency": "BDT", "availability": "https://schema.org/InStock"}},
-    {"@type": "Product", "name": "Arrest Lure — এরেস্ট লিউর", "description": "Pheromone lure for fruit fly control in vegetable crops. 2 lures per packet.", "image": "https://leadingagrobd.github.io/images/lure-arrest.webp", "brand": {"@type": "Brand", "name": "Leading Agro"}, "category": "Pheromone Lure", "offers": {"@type": "Offer", "price": "140", "priceCurrency": "BDT", "availability": "https://schema.org/InStock"}}
+    {
+      "@type": "Product",
+      "name": "Fruit Fly Trap — ফ্রুট ফ্লাই ট্র্যাপ",
+      "description": "Yellow-lid clear container fruit fly trap for fruit and vegetable crops in Bangladesh. Lure inside attracts and traps fruit flies.",
+      "image": "https://leadingagrobd.github.io/images/trap-hanging.jpg",
+      "brand": {
+        "@type": "Brand",
+        "name": "Leading Agro"
+      },
+      "category": "Fruit Fly Trap",
+      "sku": "LA-FRUIT-FLY-TRAP"
+    },
+    {
+      "@type": "Product",
+      "name": "Easy Fruit Lure — ইজি ফ্রুট লিউর",
+      "description": "Pheromone lure for fruit fly control in fruit crops. 2 lures per packet.",
+      "image": "https://leadingagrobd.github.io/images/lure-easy.webp",
+      "brand": {
+        "@type": "Brand",
+        "name": "Leading Agro"
+      },
+      "category": "Pheromone Lure",
+      "offers": {
+        "@type": "Offer",
+        "price": "140",
+        "priceCurrency": "BDT",
+        "availability": "https://schema.org/InStock",
+        "url": "https://leadingagrobd.github.io/categories.html",
+        "priceValidUntil": "2027-12-31",
+        "itemCondition": "https://schema.org/NewCondition",
+        "seller": {
+          "@type": "Organization",
+          "name": "Leading Agro",
+          "url": "https://leadingagrobd.github.io/"
+        },
+        "shippingDetails": [
+          {
+            "@type": "OfferShippingDetails",
+            "shippingRate": {
+              "@type": "MonetaryAmount",
+              "value": "100",
+              "currency": "BDT"
+            },
+            "shippingDestination": {
+              "@type": "DefinedRegion",
+              "addressCountry": "BD",
+              "addressRegion": "Dhaka"
+            }
+          },
+          {
+            "@type": "OfferShippingDetails",
+            "shippingRate": {
+              "@type": "MonetaryAmount",
+              "value": "150",
+              "currency": "BDT"
+            },
+            "shippingDestination": {
+              "@type": "DefinedRegion",
+              "addressCountry": "BD"
+            }
+          }
+        ],
+        "hasMerchantReturnPolicy": {
+          "@type": "MerchantReturnPolicy",
+          "applicableCountry": "BD",
+          "returnPolicyCategory": "https://schema.org/MerchantReturnUnspecified"
+        }
+      },
+      "sku": "LA-EASY-LURE"
+    },
+    {
+      "@type": "Product",
+      "name": "Future Fruit Lure — ফিউচার ফ্রুট লিউর",
+      "description": "Methyl eugenol 0.5 ml per lure pheromone lure for mango, guava, orange and other fruit crops. 2 lures per packet.",
+      "image": "https://leadingagrobd.github.io/images/lure-future.webp",
+      "brand": {
+        "@type": "Brand",
+        "name": "Leading Agro"
+      },
+      "category": "Pheromone Lure",
+      "offers": {
+        "@type": "Offer",
+        "price": "70",
+        "priceCurrency": "BDT",
+        "availability": "https://schema.org/InStock",
+        "url": "https://leadingagrobd.github.io/categories.html",
+        "priceValidUntil": "2027-12-31",
+        "itemCondition": "https://schema.org/NewCondition",
+        "seller": {
+          "@type": "Organization",
+          "name": "Leading Agro",
+          "url": "https://leadingagrobd.github.io/"
+        },
+        "shippingDetails": [
+          {
+            "@type": "OfferShippingDetails",
+            "shippingRate": {
+              "@type": "MonetaryAmount",
+              "value": "100",
+              "currency": "BDT"
+            },
+            "shippingDestination": {
+              "@type": "DefinedRegion",
+              "addressCountry": "BD",
+              "addressRegion": "Dhaka"
+            }
+          },
+          {
+            "@type": "OfferShippingDetails",
+            "shippingRate": {
+              "@type": "MonetaryAmount",
+              "value": "150",
+              "currency": "BDT"
+            },
+            "shippingDestination": {
+              "@type": "DefinedRegion",
+              "addressCountry": "BD"
+            }
+          }
+        ],
+        "hasMerchantReturnPolicy": {
+          "@type": "MerchantReturnPolicy",
+          "applicableCountry": "BD",
+          "returnPolicyCategory": "https://schema.org/MerchantReturnUnspecified"
+        }
+      },
+      "sku": "LA-FUTURE-LURE"
+    },
+    {
+      "@type": "Product",
+      "name": "Agent Lure — এজেন্ট লিউর",
+      "description": "Pheromone lure for fruit fly control in vegetable crops such as bitter gourd, pointed gourd, cucumber and bottle gourd. 2 lures per packet.",
+      "image": "https://leadingagrobd.github.io/images/lure-agent.webp",
+      "brand": {
+        "@type": "Brand",
+        "name": "Leading Agro"
+      },
+      "category": "Pheromone Lure",
+      "offers": {
+        "@type": "Offer",
+        "price": "70",
+        "priceCurrency": "BDT",
+        "availability": "https://schema.org/InStock",
+        "url": "https://leadingagrobd.github.io/categories.html",
+        "priceValidUntil": "2027-12-31",
+        "itemCondition": "https://schema.org/NewCondition",
+        "seller": {
+          "@type": "Organization",
+          "name": "Leading Agro",
+          "url": "https://leadingagrobd.github.io/"
+        },
+        "shippingDetails": [
+          {
+            "@type": "OfferShippingDetails",
+            "shippingRate": {
+              "@type": "MonetaryAmount",
+              "value": "100",
+              "currency": "BDT"
+            },
+            "shippingDestination": {
+              "@type": "DefinedRegion",
+              "addressCountry": "BD",
+              "addressRegion": "Dhaka"
+            }
+          },
+          {
+            "@type": "OfferShippingDetails",
+            "shippingRate": {
+              "@type": "MonetaryAmount",
+              "value": "150",
+              "currency": "BDT"
+            },
+            "shippingDestination": {
+              "@type": "DefinedRegion",
+              "addressCountry": "BD"
+            }
+          }
+        ],
+        "hasMerchantReturnPolicy": {
+          "@type": "MerchantReturnPolicy",
+          "applicableCountry": "BD",
+          "returnPolicyCategory": "https://schema.org/MerchantReturnUnspecified"
+        }
+      },
+      "sku": "LA-AGENT-LURE"
+    },
+    {
+      "@type": "Product",
+      "name": "Arrest Lure — এরেস্ট লিউর",
+      "description": "Pheromone lure for fruit fly control in vegetable crops. 2 lures per packet.",
+      "image": "https://leadingagrobd.github.io/images/lure-arrest.webp",
+      "brand": {
+        "@type": "Brand",
+        "name": "Leading Agro"
+      },
+      "category": "Pheromone Lure",
+      "offers": {
+        "@type": "Offer",
+        "price": "140",
+        "priceCurrency": "BDT",
+        "availability": "https://schema.org/InStock",
+        "url": "https://leadingagrobd.github.io/categories.html",
+        "priceValidUntil": "2027-12-31",
+        "itemCondition": "https://schema.org/NewCondition",
+        "seller": {
+          "@type": "Organization",
+          "name": "Leading Agro",
+          "url": "https://leadingagrobd.github.io/"
+        },
+        "shippingDetails": [
+          {
+            "@type": "OfferShippingDetails",
+            "shippingRate": {
+              "@type": "MonetaryAmount",
+              "value": "100",
+              "currency": "BDT"
+            },
+            "shippingDestination": {
+              "@type": "DefinedRegion",
+              "addressCountry": "BD",
+              "addressRegion": "Dhaka"
+            }
+          },
+          {
+            "@type": "OfferShippingDetails",
+            "shippingRate": {
+              "@type": "MonetaryAmount",
+              "value": "150",
+              "currency": "BDT"
+            },
+            "shippingDestination": {
+              "@type": "DefinedRegion",
+              "addressCountry": "BD"
+            }
+          }
+        ],
+        "hasMerchantReturnPolicy": {
+          "@type": "MerchantReturnPolicy",
+          "applicableCountry": "BD",
+          "returnPolicyCategory": "https://schema.org/MerchantReturnUnspecified"
+        }
+      },
+      "sku": "LA-ARREST-LURE"
+    }
   ]
 }
 </script>
