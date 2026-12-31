@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<title>অর্ডার করুন | Leading Agro</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Leading Agro-র ফ্রুট ফ্লাই ট্র্যাপ ও ফেরোমন লিউর (এরেস্ট, ইজি, ফিউচার, এজেন্ট) অর্ডার করুন। হটলাইন: +8801712-079793।">
+<link rel="canonical" href="https://leadingagrobd.github.io/order.html">
+<link rel="icon" href="images/logo.png">
+<style>
+:root{--brand:#2e8a1a;--brand-dark:#256e15;--soft:#e9f5e4;--ink:#1e1e27;--grey:#5f6368}
+*{box-sizing:border-box}body{margin:0;font-family:"Hind Siliguri","Noto Sans Bengali",Arial,sans-serif;color:var(--ink);background:#f7faf5}
+header{background:#fff;border-bottom:3px solid var(--brand);padding:12px 16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header img{height:56px;width:auto}header nav{margin-left:auto}header nav a{color:var(--ink);text-decoration:none;font-weight:700;margin-left:16px}
+main{max-width:720px;margin:0 auto;padding:28px 16px 60px}
+h1{color:var(--brand-dark);margin:8px 0 4px}.sub{color:var(--grey);margin-top:0}
+form{background:#fff;border:1px solid #e2eee0;border-radius:16px;padding:22px;box-shadow:0 4px 18px rgba(46,138,26,.08)}
+label{display:block;font-weight:700;margin:16px 0 6px}
+input,select{width:100%;padding:12px;border:1px solid #c9d8c5;border-radius:10px;font-size:16px;font-family:inherit;background:#fff}
+input:focus,select:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:560px){.row{grid-template-columns:1fr}}
+.radio{display:flex;gap:10px}.radio label{flex:1;margin:0;font-weight:400;border:1px solid #c9d8c5;border-radius:10px;padding:12px;cursor:pointer}
+.radio input{width:auto;margin-right:8px}
+.summary{background:var(--soft);border-radius:12px;padding:16px;margin-top:20px;line-height:1.9}
+.summary .total{font-size:20px;font-weight:800;color:var(--brand-dark)}
+button{width:100%;margin-top:20px;background:var(--brand);color:#fff;border:0;border-radius:999px;padding:15px;font-size:18px;font-weight:800;cursor:pointer;font-family:inherit}
+button:hover{background:var(--brand-dark)}button:disabled{opacity:.6;cursor:wait}
+.note{color:var(--grey);font-size:14px;line-height:1.7}
+#result{margin-top:18px;border-radius:12px;padding:16px;line-height:1.8;display:none;white-space:pre-wrap}
+#result.ok{display:block;background:var(--soft);border:1px solid var(--brand)}
+#result.warn{display:block;background:#fff8e6;border:1px solid #e0a800}
+footer{text-align:center;color:var(--grey);padding:24px 16px;font-size:14px}
+a{color:var(--brand-dark)}
+</style>
+</head>
+<body>
+<header>
+<a href="index.html"><img src="images/logo.png" alt="Leading Agro"></a>
+<nav><a href="index.html">হোম</a><a href="categories.html">সকল পণ্য</a><a href="single.html">লাইসেন্স</a><a href="contact.html">যোগাযোগ</a></nav>
+</header>
+<main>
+<h1>অর্ডার করুন</h1>
+<p class="sub">নিচের তথ্য পূরণ করুন। অর্ডার নিশ্চিত করতে আমরা কল করব। সাহায্যের জন্য হটলাইন: <a href="tel:+8801712079793">+8801712-079793</a></p>
+<form id="orderForm" novalidate>
+<label for="name">নাম *</label>
+<input id="name" name="name" required autocomplete="name" placeholder="আপনার নাম">
+<label for="mobile">মোবাইল *</label>
+<input id="mobile" name="mobile" required inputmode="tel" autocomplete="tel" placeholder="01XXXXXXXXX">
+<label for="village">গ্রাম/এলাকা *</label>
+<input id="village" name="village" required placeholder="গ্রাম বা এলাকার নাম">
+<div class="row">
+<div><label for="thana">থানা/উপজেলা *</label><input id="thana" name="thana" required></div>
+<div><label for="district">জেলা *</label><input id="district" name="district" required></div>
+</div>
+<label for="product">পণ্য *</label>
+<select id="product" name="product" required>
+<option value="">পণ্য বেছে নিন</option>
+<option value="এরেস্ট">এরেস্ট লিউর (সবজির জন্য)</option>
+<option value="ইজি">ইজি লিউর (ফলের জন্য)</option>
+<option value="ফিউচার">ফিউচার লিউর (ফলের জন্য)</option>
+<option value="এজেন্ট">এজেন্ট লিউর (সবজির জন্য)</option>
+<option value="ফ্রুট ফ্লাই ট্র্যাপ">ফ্রুট ফ্লাই ট্র্যাপ</option>
+</select>
+<label>ধরন *</label>
+<div class="radio">
+<label><input type="radio" name="type" value="খুচরা" checked>খুচরা</label>
+<label><input type="radio" name="type" value="পাইকারি">পাইকারি</label>
+</div>
+<div class="row">
+<div><label for="qty">পরিমাণ (প্যাকেট) *</label><input id="qty" name="qty" type="number" min="1" step="1" value="1" required></div>
+<div><label for="area">ডেলিভারি এলাকা *</label>
+<select id="area" name="area" required>
+<option value="ঢাকার ভেতরে">ঢাকার ভেতরে</option>
+<option value="ঢাকার বাইরে">ঢাকার বাইরে</option>
+</select></div>
+</div>
+<div class="summary" id="summary">পণ্য বেছে নিলে এখানে আপনার অর্ডারের হিসাব দেখা যাবে।</div>
+<button type="submit" id="submitBtn">অর্ডার জমা দিন</button>
+<p class="note">পাইকারি অর্ডারে ডেলিভারি সম্পূর্ণ ফ্রি। ফ্রুট ফ্লাই ট্র্যাপের দাম জানতে কল করুন <a href="tel:+8801712079793">01712-079793</a>।</p>
+<div id="result" role="status"></div>
+</form>
+</main>
+<footer>© 2026 Leading Agro | হটলাইন: <a href="tel:+8801712079793">+8801712-079793</a> | <a href="mailto:leadingagro2024@gmail.com">leadingagro2024@gmail.com</a></footer>
+<script>
+// Order submit endpoint (Google Apps Script web app). Empty = not connected yet:
+// the form then honestly asks the customer to call instead of pretending success.
+var ORDER_ENDPOINT = "";
+var PRICES = {"এরেস্ট":{retail:140,wholesale:80},"ইজি":{retail:140,wholesale:80},"ফিউচার":{retail:70,wholesale:30},"এজেন্ট":{retail:70,wholesale:30}};
+function bn(n){return String(n).replace(/[0-9]/g,function(d){return "০১২৩৪৫৬৭৮৯"[d];});}
+function val(id){return document.getElementById(id).value.trim();}
+function calc(){
+  var product=val("product"), type=document.querySelector('input[name="type"]:checked').value;
+  var qty=Math.max(1,parseInt(val("qty"),10)||1), area=val("area");
+  var delivery = type==="পাইকারি" ? 0 : (area==="ঢাকার ভেতরে" ? 100 : 150);
+  if(product==="ফ্রুট ফ্লাই ট্র্যাপ") return {product:product,type:type,qty:qty,area:area,unit:null,goods:null,delivery:delivery,total:null};
+  var p=PRICES[product]; if(!p) return null;
+  var unit = type==="পাইকারি" ? p.wholesale : p.retail;
+  return {product:product,type:type,qty:qty,area:area,unit:unit,goods:unit*qty,delivery:delivery,total:unit*qty+delivery};
+}
+function render(){
+  var c=calc(), el=document.getElementById("summary");
+  if(!c){el.textContent="পণ্য বেছে নিলে এখানে আপনার অর্ডারের হিসাব দেখা যাবে।";return;}
+  if(c.total===null){el.innerHTML="ফ্রুট ফ্লাই ট্র্যাপের দাম জানতে কল করুন <b>০১৭১২-০৭৯৭৯৩</b>।<br>ডেলিভারি চার্জ: "+(c.delivery===0?"ফ্রি (পাইকারি)":"৳"+bn(c.delivery));return;}
+  el.innerHTML="পণ্য: <b>"+c.product+"</b> ("+c.type+") × "+bn(c.qty)+" প্যাকেট<br>"+
+    "পণ্যের দাম: ৳"+bn(c.unit)+" × "+bn(c.qty)+" = ৳"+bn(c.goods)+"<br>"+
+    "ডেলিভারি চার্জ: "+(c.delivery===0?"ফ্রি (পাইকারি)":"৳"+bn(c.delivery))+"<br>"+
+    "<span class='total'>সর্বমোট: ৳"+bn(c.total)+"</span>";
+}
+["product","qty","area"].forEach(function(id){document.getElementById(id).addEventListener("input",render);});
+document.querySelectorAll('input[name="type"]').forEach(function(r){r.addEventListener("change",render);});
+render();
+document.getElementById("orderForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  var result=document.getElementById("result"), btn=document.getElementById("submitBtn");
+  var required=["name","mobile","village","thana","district","product"];
+  for(var i=0;i<required.length;i++){ if(!val(required[i])){ document.getElementById(required[i]).focus(); result.className="warn"; result.textContent="অনুগ্রহ করে সব তথ্য পূরণ করুন।"; return; } }
+  if(!/^01[3-9]\d{8}$/.test(val("mobile").replace(/[\s-]/g,""))){
+    document.getElementById("mobile").focus(); result.className="warn";
+    result.textContent="সঠিক ১১ সংখ্যার মোবাইল নম্বর দিন (যেমন 01712-079793)।"; return;
+  }
+  var c=calc();
+  var order={name:val("name"),mobile:val("mobile"),village:val("village"),thana:val("thana"),district:val("district"),
+    product:c.product,type:c.type,qty:c.qty,unit:c.unit,goods:c.goods,area:c.area,delivery:c.delivery,total:c.total,
+    source:"leadingagrobd.github.io/order.html"};
+  var summary="নাম: "+order.name+"\nমোবাইল: "+order.mobile+"\nঠিকানা: "+order.village+", "+order.thana+", "+order.district+
+    "\nপণ্য: "+order.product+" ("+order.type+") × "+bn(order.qty)+" প্যাকেট"+
+    (order.total===null?"\nদাম জানতে কল করুন ০১৭১২-০৭৯৭৯৩":"\nসর্বমোট: ৳"+bn(order.total)+" (ডেলিভারিসহ)");
+  if(!ORDER_ENDPOINT){
+    result.className="warn";
+    result.textContent="অনলাইনে অর্ডার জমা এখনো চালু হয়নি। অনুগ্রহ করে কল করে অর্ডারটি নিশ্চিত করুন: 01712-079793\n\nআপনার অর্ডারের বিবরণ:\n"+summary;
+    return;
+  }
+  btn.disabled=true; btn.textContent="জমা হচ্ছে…";
+  fetch(ORDER_ENDPOINT,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(order)})
+  .then(function(){
+    result.className="ok";
+    result.textContent="ধন্যবাদ! আপনার অর্ডার জমা হয়েছে। নিশ্চিত করতে আমরা শীঘ্রই কল করব।\n\n"+summary;
+    document.getElementById("orderForm").reset(); render();
+  })
+  .catch(function(){
+    result.className="warn";
+    result.textContent="দুঃখিত, অর্ডার জমা হয়নি। অনুগ্রহ করে কল করুন: 01712-079793\n\n"+summary;
+  })
+  .finally(function(){btn.disabled=false;btn.textContent="অর্ডার জমা দিন";});
+});
+</script>
+</body>
+</html>
